@@ -20,6 +20,12 @@ $ strip target/release/openwec
 $ strip target/release/openwecd
 ```
 
+By default, OpenWEC reads its configuration from `/etc/openwec.conf.toml`. To use another default location, set `OPENWEC_DEFAULT_CONFIG_FILE` at build time:
+
+```bash
+$ OPENWEC_DEFAULT_CONFIG_FILE=/opt/openwec/openwec.conf.toml cargo build --release
+```
+
 ## Basic configuration example
 
 This example uses Kerberos authentication. For a basic example using TLS, see [tls.md](tls.md).

@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add an optional Prometheus endpoint that exposes metrics (#190)
 - Optionally wrap TCP stream in a TLS session in TCP driver (#203)
 - Support for SPNEGO authentication (#307)
+- Allow configuring the default configuration file path at build time (#323)
 
 ## Changed
 
@@ -24,6 +25,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Removed
 
 - Subscription filters can no longer be created nor edited using the cli (#186)
+
+### Fixed
+
+- Fix broken title in tls.md (#320)
 
 ## [v0.3.0]
 
