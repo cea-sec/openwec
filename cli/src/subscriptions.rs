@@ -989,7 +989,7 @@ async fn skell(_db: &Db, matches: &ArgMatches) -> Result<()> {
 
 /***
  * Helpers
-***/
+ ***/
 
 async fn find_subscription(db: &Db, matches: &ArgMatches) -> Result<SubscriptionData> {
     let identifier = matches
